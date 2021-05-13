@@ -19,6 +19,10 @@ todo-with-ktor-vueは[ktor](https://ktor.io/)を勉強するために作成し�
 
 ## Httpテスト
 
-- テストファイル名は対象クラス名 + Spek
+- テストファイル名は対象API論理名 + Test
 - APIの返り値、副作用を検証する
 - routingとcontrollerをテストする感覚で
+
+## メモ
+
+開発の終わりにはformat + lint + test + coverage reportをしよう
