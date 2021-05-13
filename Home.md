@@ -1,5 +1,20 @@
-todo-with-ktor-vueは[ktor](https://ktor.io/)の勉強のための作成したリポジトリ
+## 概要
 
+todo-with-ktor-vueは[ktor](https://ktor.io/)を勉強するために作成したリポジトリで、開発環境で動くtodoアプリがコンセプト。
 
+## アーキテクチャ
+
+- MVC + UseCase層 + Domain層
+
+## 仕様書
+
+- ICONIXをベースにアプリの仕様書は残すつもり
+- なおBDDはしない
+
+## テスト
+
+- テストファイル名は対象クラス名 + Spek
+- 関数の返り値、副作用を検証する
+- テスト対象は主にロジックなど、authやpersistenceのパッケージに含まれるものはロジックではないのでテストしない
 
 
