@@ -26,3 +26,5 @@ todo-with-ktor-vueは[ktor](https://ktor.io/)を勉強するために作成し�
 ## メモ
 
 開発の終わりにはformat + lint + test + coverage reportをしよう
+mainコンポーネントに属するもの、Controllerなどは下位のモジュールをモック化する
+なお、モック化したものは必ず呼び出し（ものによっては引数や回数を）を検証し、他のテストに影響が出ないように解除をする
