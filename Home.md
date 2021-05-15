@@ -19,9 +19,10 @@ todo-with-ktor-vueは[ktor](https://ktor.io/)を勉強するために作成し�
 
 ## Httpテスト
 
-- テストファイル名は対象API論理名 + Test
+- テストファイル名は対象API論理名 + Spec
 - APIの返り値、副作用を検証する
-- routingとcontrollerをテストする感覚で
+- routingとcontrollerをテストする感覚で、まぁ主にControllerの振る舞い
+- controllerのテストは下位のモジュールの振る舞いを知っている必要があって、振る舞いを一つ取り出してテストする
 
 ## メモ
 
