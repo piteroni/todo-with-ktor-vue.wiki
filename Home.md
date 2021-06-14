@@ -45,3 +45,4 @@ mainコンポーネントに属するもの、Controllerなどは下位のモジ
 Repository Patternは使わない、一旦比較的慣れてるActive RecordsでDBアクセスを書いて、Repository Patternでどうかくかを意識するようにする
 
 境界値テストや異常系テストは今回はやらない、まだそこまで自動化できない
+UseCase層の肥大化は今回は考慮しない、考慮する場合はMethod Object Patternを使うことで回避できる
