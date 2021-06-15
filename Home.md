@@ -30,6 +30,11 @@ todo-with-ktor-vueは[ktor](https://ktor.io/)を勉強するために作成し�
 - なのでdi containerはまず空でbindして、例外を発生させるようにする
 - 実装時には具象クラスをbindするようにし、テスト時はmockをbindするようにする
 
+## バリデーション方針
+
+- バリデーションはDomain、Web API、UIの3つのレイヤーで必要に応じて行う
+- Domainレイヤーはドメイン知識を書く場所なので、必然的にバリデーションは書かれる
+
 ## Httpテスト
 
 - テストファイル名は対象API論理名 + Spec
