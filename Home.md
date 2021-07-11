@@ -4,7 +4,7 @@ todo-with-ktor-vueは[ktor](https://ktor.io/)を勉強するために作成し�
 
 ## アーキテクチャ
 
-- MVC + UseCase層 + Domain層
+- Onion
 
 ## 仕様書
 
